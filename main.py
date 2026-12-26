@@ -32,7 +32,7 @@ MATERIAL_LINK = "https://ya.ru"
 logging.basicConfig(level=logging.INFO)
 
 # Создаём бота и диспетчер
-bot = Bot(token=BOT_TOKEN, session=session, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
+bot = Bot(token=BOT_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
 dp = Dispatcher()
 
 
