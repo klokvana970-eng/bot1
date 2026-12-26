@@ -1,3 +1,4 @@
+import os
 import asyncio
 import logging
 
@@ -14,7 +15,7 @@ from aiogram.types import (
 
 # ==================== НАСТРОЙКИ ====================
 # Токен бота (получить у @BotFather)
-BOT_TOKEN = "8672235645:AAFKDi8xNW8nRq2MEzDkGX9nqAv4L77BbcA"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 # Ссылка на канал (используется для кнопки-ссылки)
 CHANNEL_LINK = "https://t.me/DDDDDDDDDDDDDDDDDK"
