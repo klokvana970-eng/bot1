@@ -15,7 +15,7 @@ from aiogram.types import (
 
 # ==================== НАСТРОЙКИ ====================
 # Токен бота (получить у @BotFather)
-BOT_TOKEN = os.getenv("BOT_TOKEN")
+BOT_TOKEN = os.getenv("MY_BOT_TOKEN")
 
 # Ссылка на канал (используется для кнопки-ссылки)
 CHANNEL_LINK = "https://t.me/DDDDDDDDDDDDDDDDDK"
